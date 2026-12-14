@@ -1,0 +1,52 @@
+.outer{
+    width:90%;
+    height:auto;
+    border: 1px solid black;
+    margin:auto;
+    padding: 5px;
+    overflow: hidden;
+}
+
+.inner{
+    width: 100%;
+    height: auto;
+    border: 1px solid;
+    margin:auto;
+    background-color: lightgrey;
+    color: black;
+    text-align: center;
+    padding: 10px;
+}
+ .inner h1{
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    color: black;
+}
+.main, .second{
+    margin: 5px;
+}
+
+.main a{
+    display: inline-block;
+    width: 60px;
+    height: 30px;
+    background-color: lightblue;
+    color: purple;
+    text-decoration: none;
+    text-align: center;
+    padding: 5px;
+    margin-right: 5px;
+}
+
+.second a{
+    float: left;
+    width: 60px;
+    height: 30px;
+    background-color: rgb(111, 252, 111);
+    color: purple;
+    text-decoration: none;
+    text-align: center;
+    padding: 5px;
+    margin-right: 5px;
+}
